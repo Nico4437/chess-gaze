@@ -52,8 +52,6 @@ Where the score comes from, 200 seconds into Gukesh's thinking:
 
 It reads all 10 images per second of the video on a laptop graphics card (RTX 4080), less than 0.1 second after each image.
 
-This is a good example, picked by hand. The next section counts every move.
-
 ## The gaze adds a small but real signal
 
 How often is the move really played found at the first try?
