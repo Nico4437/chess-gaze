@@ -1,0 +1,8 @@
+kind,group,moves,gain,low,high,engines,engines_gaze
+time,Under 15 s,72,1.2158,-4.027,6.2135,0.6944,0.7222
+time,15 s to 1 min,150,3.351,1.0366,5.8286,0.6467,0.6467
+time,1 to 5 min,218,3.5417,0.2965,6.7526,0.5,0.5229
+time,Over 5 min,130,-1.1253,-5.49,3.2653,0.3923,0.4
+choice,Open choice,325,2.5569,-0.3196,5.4116,0.4554,0.4769
+choice,Slight preference,132,0.757,-2.3777,3.8293,0.5455,0.5455
+choice,Clear best move,113,2.4445,-0.1944,5.2449,0.7699,0.7788

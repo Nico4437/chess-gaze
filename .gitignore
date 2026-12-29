@@ -1,0 +1,11 @@
+videos/
+videos
+work/
+originaux/
+ETAT.md
+*.ps1
+__pycache__/
+*.pyc
+*.pt
+.venv/
+.DS_Store

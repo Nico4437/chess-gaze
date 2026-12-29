@@ -1,0 +1,12 @@
+{
+ "No image": {
+  "mean_error": 2.255,
+  "median_error": 2.131,
+  "touches": 1518
+ },
+ "Face": {
+  "mean_error": 1.388,
+  "median_error": 1.248,
+  "touches": 1518
+ }
+}

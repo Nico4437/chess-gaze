@@ -1,0 +1,12 @@
+numpy>=2.0
+pandas>=2.2
+opencv-python-headless>=4.10
+matplotlib>=3.9
+pillow>=10
+chess>=1.10
+scipy>=1.13
+scikit-learn>=1.5
+torch>=2.4
+ultralytics>=8.2
+pycairo>=1.26 ; sys_platform == "win32"
+cairocffi>=1.7 ; sys_platform != "win32"
